@@ -27,7 +27,7 @@ search:
     Assemblée Osuny #35 Réunion mensuelle ouverte
 
   body: >-
-    <p>  <br>Nous organisons une réunion mensuelle ouverte, le premier jeudi de chaque mois, dans le but de rassembler toute la communauté Osuny. Cet événement est un moment d'échange et de discussions, pendant lequel l'équipe noesya présente les avancées fonctionnelles. Cet événement est ouvert, vous êtes libre de venir quand vous le souhaitez, il n'y a aucune obligation d'être présent·e chaque mois, c'est à votre convenance. Nous souhaitons co-construire l'ordre du jour de cette réunion mensuelle avec vous, donc nous sommes à l'écoute de vos remarques et/ou questions. Accéder à la vidéoconférence</p>  <p>   <br>Cette assemblée aura lieu en présentiel à la maison noesya</p>
+    <p>Présences  <br> Release Front  <br>   <br>Il s'agit pour ce mois-ci principalement de corrections. Correction sur les organisations en front, le rôle n'apparaissait pas en front sur les sites, un petit correctif a été fait. Contribution extérieure de la part de Chloé (code filao) sur le code : sur la table des matières, liens rapides dans le menu accessibilité améliorés, les conditions d'affichage étaient dysfonctionnelles sur les sites ou elle était cachée. Chloé a réparé.</p>  <p> Ajustement des réglages de tailles d'image pour qu'elles ne soient plus floues Pour l'agenda, ils ont en ce moment une exposition qu'ils mettent en avant sur la page agenda, mais on ne la voyait pas sur la page agenda, dans le flux des expos. Cela mène à une possible V3 de l'agenda (voir assemblée 34). Pour répondre immédiatement au besoin de la gaité, on a construit une boîte de dialogue qui met en avant l'expo choisie. Cela se règle depuis les réglages du bloc footer. Ainsi ce comportement ne s'affiche que sur les pages de l'agenda. La boite de dialogue, sans cookies, s'enlève pour la navigation de l'usager pour un temps donné s'il la ferme, afin de rendre la navigation fluide. Juste après ce développement, il y a eu une demande de la métropole de Rennes de permettre la fermeture des alertes, qui a permis un arbitrage similaire, à la différence que l'alerte revient à chaque changement d'onglet. On a eu une demande sur le même thème par la Criée, où on enlève la possibilité de fermer l'alerte.</p>  <p> Ajout d'un type de mise en avant (donc 3 possibilités : faible, légère, forte) Du travail à venir pour les prochaines versions d'Hugo.</p>  <p> Release Back  <br>   <br>Correction d'une mauvaise présentation des contextes d'utilisation des images Sur le bloc timeline, le showcase montre maintenant le nombre de sites en production avec osuny :  https://showcase.osuny.org/timeline  <br> Ajout d'accès aux settings pour les website managers Le ratio des images était mal calculé et est désormais réparé Les événements très longs qui échouaient sont réparés Ajout d'une sécurité pour les admins : les délais d'accord de droits sont réduits Corrections diverses et mises à jour de versions des langages de programmation (point sur les langages de programmation : avec le développement de l'IA, ces mises à jour ont lieu de plus en plus fréquemment)</p>  <p> Détection des blocs HTML qui sont vides pour éviter de bloquer la compilation du site Suppression des liens de projet dans la prévisualisation en admin, sauf que dans la preview des blocs projets qui sont spécifiques au site, on mettait des liens mais ça ne servait à rien Possibilité de filtrer les utilisateurs par rôle sur la partie de serveur Affichage de la date de mise à jour des fichiers et des photos Suppression de l'html dans les fichiers.ics (événements téléchargés) Amélioration du lien entre personne et utilisateurices Déploiement en back d'un type de mise en avant (donc 3 possibilités : faible, llégère, forte) Possibilité de gérer le bloc de footer pour les gestionnaires de sites web Maintenant, l'administration peut voir et filtrer l'état d'optin des gens, mais elle ne peut pas forcer l'optin d'un usager Intégration de NoDC (no Data center = Pas de datacenter) : une personne de Deuxfleurs qui souhaite s'orienter sur la prestation d'un service d'hébergement, la suite de l'espace de prototypage de Deuxfleurs. Ambition de devenir le Netlify de la postcroissance (européen, sans datacenter, avec une indépendance en énergie également). Actuellement, un point est à la maison noesya, on fait des tests sur osuny, et ensuite on verra pour un transfert des sites qui souhaitent être transférés. Maintenant, systématiquement, les sites seront hébergés par NoDC. Cela rejoint la campagne de souveraineté sur laquelle on travaille avec Louis Derrac, qu'on prépare au premier trimestre 2027, pour financer les coûts ponctuels et récurrents et l'implémentation de fournisseurs européens (sortie de github par exemple).</p>  <p> Nouveautés sites  <br>   <br>ctrl académie par Ecedi :  https://www.ctrl-academie.fr/  <br> https://dokidocs.com/ https://gccd.iut.u-bordeaux.fr/ https://manufacture.institut.design/ https://rdv.code-filao.fr/ https://www.thecuriousbards.com/ Nicolas Paries présente le site de Matt Tutt en cours de réalisation, no to big tech</p>  <p> Discussions  <br>   <br>CGU Sandra :  Présentation d'un cas de ce qui s'est passé avec Kirby. Récemment, une personne de l'équipe Kirby a choisi de refuser la création d'un site pour l'afd en Allemagne. Qu'en pensez-vous côté osuny ? Voir ici :  https://getkirby.com/license/2026-09-08#restrictions__disallowed-uses Arnaud :  Effectivement, ça pose la question de la responsabilité de chacun : hébergeur, fournisseur de service osuny ; acutellement tout tient dans les CGV de noesya. Il faudrait faire des CGU osuny.</p>  <p> Seb :  Oui, il faudrait. Choix : création de CGU, et partage de ces CGU (slack, mail...) ; Ensuite, créditer Sandra et Kirby (valider avant d'envoyer le texte) Communs et genre Olivia :  Prenons un temps pour présenter Justine, MCF a l'université de Montpellier, groupe de travail sur les communs et le genre. Justine :  Je suis enseignante chercheuse et aussi à la coop des communs, je suis dans le GDT genre et commun avec Vera Vidal et Croline de Meyer. Il y a des choses qui ont été observées, et on travaille dessus. Je suis ici pour observer ce qui s'est passé. Arnaud :  Olivia tu peux nous donner du contexte ? Olivia :  L'an dernier, on s'est rendu compte que la part de développeuses qui s'emparent d'osuny est importante. On s'est donc dit qu'un sujet était à creuser, on a fait une première réunion en non-mixité qui s'est bien passée. On pense mener un événement à la maison noesya en janvier qui explore cette thématique. On attend de s'accorder en janvier. Financier Sandra :  on a des personnes qui ont de l'intérêt pour ce genre de site, mais si les personnes ne peuvent pas payer, ne correspondent pas à la cible, comment on fait ? Je pense proposer à des personnes à l'étranger. J'ai peut-être pas assez présenté que derrière l'outil, il y a l'équipe, et qu'il faut faire fonctionner Deuxfleurs, la maintenance et l'accessibilité. Arnaud :  Explication des coûts : quand on parle du cout d'osuny, il y a plusieurs logiques qui se superposent : travail de code du site, TMA, contribution libre à osuny (ajd portée par noesya). Ce n'est pas bien clair à ce sujet. Il y a encore du boulot d'explication et de simplification. On avait eu une discussion sur les sites des artisan·es d'art (il y a quelques mois). On pensait faire une sorte de système de template combinable. typo, couleurs, header et footer. Au final, on a pas fait ça. Sandra, est-ce que ce serait pas un bon moment pour fabriquer un système de template. Sandra :  Super idée ! Il faut aussi regarder les artisan·es qui n'ont pas forcément de site, qui vont pouvoir promouvoir leur activité en dehors de FB, instagram, etc.</p>  <p> Arnaud :  Une solution pour des gens qui veulent juste des choses simples et bien, on part sur ça de notre côté. Il ne faut pas négliger le côté accompagnement humain pour des personnes pour qui le numérique est pénible.  Sandra :  Je voulais rajouter quelque chose, il y a d'un côté des gens qui sont pas à l'aise, et d'autre plus à l'aise qui veulent utiliser l'IA, et passer par des agents IA. Ca ne devrait pas avoir lieu, mais ça arrive. La question des agents IA avec nos outils, elle se pose aussi.  Arnaud :  Nous au niveau de noesya, on a pas encore de doctrine sur l'IA, on a besoin encore besoin de temps. Sur osuny, quelqu'un a essayé, mais jusqu'à maintenant ce sont des échecs. N'est ce pas une bonne piste ? Je ne sais pas. D'un autre côté, on lance avec Etienne Mineur une expérimentation de modèle d'IA libre, dans les ruines, sur des machines reconditionnées sur lesquelles on peut faire tourner des petits modèles préconfigurés par rapport à des pratiques métiers et qui sont de l'assemblage de ruines. Est-ce qu'on ne mettrait pas dans les règles de fonctionnement d'une de ces machines toute la doc osuny etc, pour proposer une machine qui sait faire de la config et du Saas osuny. Sandra :  Je pense qu'il y a toujours ce côté humain.  Arnaud :  La question que posait Sandra, c'est qu'est-ce qu'on fait des personnes qui veulent tout faire avec Claude. Actuellement il y a un mouvement de retrait de sites wordpress. Leur proportion baisse et assez massivement, au profit de sites qui n'ont pas de CMS. PAB+Alexis :  Effectivement, les statistiques le confirment Sandra :  confirme Arnaud :  Je propose qu'on maintienne le caractère humain pour osuny, mais ça ouvre la question de comment on affirme  Sandra :  insister sur le fait qu'il ya des humains derrière le site, et il faudrait insister sur la qualité et les gens devraient pouvoir comprendre ce que c'est de faire un site avec osuny. Pas faire un site pour faire un site. Arnaud :  Donc pas d'IA. Sandra :  tout à fait, d'autant que ça crée une dépendance. Images et photos Justin :  peut être remplacer le terme photo par images dans la photothèque Accord général, le terme sera modifié. MISC  <br> Pour les pages natives, financer la possibilité d'ajouter des blocs en dessous du bloc liste obligatoire. Ce bloc obligatoire pourra alors être dépublié mais jamais supprimé.  <br> Quelles pages natives garder : personnes, politique de confidentialité, équipe éditoriale. Ces pages ont été créées au début d'osuny mais leur contenu est douteux, et on se demande si on doit continuer à les garder.  <br> La présentation des blocs, aujourd'hui en code, pourra être intégré du côté éditorial, cela avait déjà été validé dans une précédente assemblée. Il faut le budget et prendre le temps de l'intégrer.  <br>  <br> Gestion de la pérennité dans l'espace de gestion des images (photothèque).  <br> Développement d'une fonction de redirection améliorée des contenus lors de la curation en front. </p>
 
 date: "2026-12-03T10:00:00+01:00"
 dates:
@@ -97,7 +97,7 @@ breadcrumbs:
 design:
   full_width: false
   toc:
-    present: false
+    present: true
     offcanvas: false
 
 current_time_slot:
@@ -156,24 +156,116 @@ meta_description: >-
 header_cta:
 
 contents_reading_time:
-  seconds: 29
+  seconds: 457
   text: >-
-    moins d'une minute
+    8 minutes
 contents:
   - kind: block
-    template: chapter
+    template: title
+    title: >-
+      Présences
+    slug: >-
+      presences
+    ranks:
+      base: 2
+      self: 2
+    top:
+      active: true
+      title: 
+        value: >-
+          Présences
+        heading: 2
+
+    data:
+      layout: classic
+
+
+  - kind: block
+    template: persons
 
 
     ranks:
-      base: 2
+      base: 3
+      children: 3
     top:
       active: false
 
     data:
-      layout: no_background
-      text: >-
-        <p>Nous organisons une réunion mensuelle ouverte, le premier jeudi de chaque mois, dans le but de rassembler toute la communauté Osuny. Cet événement est un moment d'échange et de discussions, pendant lequel l'équipe noesya présente les avancées fonctionnelles. Cet événement est ouvert, vous êtes libre de venir quand vous le souhaitez, il n'y a aucune obligation d'être présent·e chaque mois, c'est à votre convenance. Nous souhaitons co-construire l'ordre du jour de cette réunion mensuelle avec vous, donc nous sommes à l'écoute de vos remarques et/ou questions.</p><p><a href="https://visio.liiib.re/twy-azyr-gac" target="_blank" rel="noreferrer">Accéder à la vidéoconférence <span class="sr-only">(lien externe)</span></a></p>
 
+      layout: grid
+      options:
+        image: true
+        summary: true
+        link: true
+        contact: false
+
+      persons:
+        - permalink: "/personnes/arnaud-levy/"
+          path: "/persons/arnaud-levy"
+          slug: "arnaud-levy"
+          file: "content/fr/persons/arnaud-levy.html"
+
+        - permalink: "/personnes/arnaud-bridou/"
+          path: "/persons/arnaud-bridou"
+          slug: "arnaud-bridou"
+          file: "content/fr/persons/arnaud-bridou.html"
+
+        - permalink: "/personnes/pierre-andre-boissinot/"
+          path: "/persons/pierre-andre-boissinot"
+          slug: "pierre-andre-boissinot"
+          file: "content/fr/persons/pierre-andre-boissinot.html"
+
+        - permalink: "/personnes/sebastien-gaya/"
+          path: "/persons/sebastien-gaya"
+          slug: "sebastien-gaya"
+          file: "content/fr/persons/sebastien-gaya.html"
+
+        - permalink: "/personnes/alexis-benoit/"
+          path: "/persons/alexis-benoit"
+          slug: "alexis-benoit"
+          file: "content/fr/persons/alexis-benoit.html"
+
+        - permalink: "/personnes/justin-puyo/"
+          path: "/persons/justin-puyo"
+          slug: "justin-puyo"
+          file: "content/fr/persons/justin-puyo.html"
+
+        - permalink: "/personnes/sandra-kpodar/"
+          path: "/persons/sandra-kpodar"
+          slug: "sandra-kpodar"
+          file: "content/fr/persons/sandra-kpodar.html"
+
+        - permalink: "/personnes/justine-loizeau/"
+          path: "/persons/justine-loizeau"
+          slug: "justine-loizeau"
+          file: "content/fr/persons/justine-loizeau.html"
+
+        - permalink: "/personnes/nicolas-paries/"
+          path: "/persons/nicolas-paries"
+          slug: "nicolas-paries"
+          file: "content/fr/persons/nicolas-paries.html"
+
+      quantity: 9
+
+
+  - kind: block
+    template: title
+    title: >-
+      Release Front
+    slug: >-
+      release-front
+    ranks:
+      base: 2
+      self: 2
+    top:
+      active: true
+      title: 
+        value: >-
+          Release Front
+        heading: 2
+
+    data:
+      layout: classic
 
 
   - kind: block
@@ -181,14 +273,122 @@ contents:
 
 
     ranks:
-      base: 2
+      base: 3
     top:
       active: false
 
     data:
       layout: no_background
       text: >-
-        <p>Cette assemblée aura lieu en présentiel à la maison noesya</p>
+        <p>Il s'agit pour ce mois-ci principalement de corrections.</p><ul><li>Correction sur les organisations en front, le rôle n'apparaissait pas en front sur les sites, un petit correctif a été fait.</li></ul><ul><li>Contribution extérieure de la part de Chloé (code filao) sur le code : sur la table des matières, liens rapides dans le menu accessibilité améliorés, les conditions d'affichage étaient dysfonctionnelles sur les sites ou elle était cachée. Chloé a réparé.  </li></ul><ul><li>Ajustement des réglages de tailles d'image pour qu'elles ne soient plus floues</li></ul><ul><li>Pour l'agenda, ils ont en ce moment une exposition qu'ils mettent en avant sur la page agenda, mais on ne la voyait pas sur la page agenda, dans le flux des expos. Cela mène à une possible V3 de l'agenda (voir assemblée 34). Pour répondre immédiatement au besoin de la gaité, on a construit une boîte de dialogue qui met en avant l'expo choisie. Cela se règle depuis les réglages du bloc footer. Ainsi ce comportement ne s'affiche que sur les pages de l'agenda. La boite de dialogue, sans cookies, s'enlève pour la navigation de l'usager pour un temps donné s'il la ferme, afin de rendre la navigation fluide. Juste après ce développement, il y a eu une demande de la métropole de Rennes de permettre la fermeture des alertes, qui a permis un arbitrage similaire, à la différence que l'alerte revient à chaque changement d'onglet. On a eu une demande sur le même thème par la Criée, où on enlève la possibilité de fermer l'alerte.  </li></ul><ul><li>Ajout d'un type de mise en avant (donc 3 possibilités : faible, légère, forte)</li></ul><ul><li>Du travail à venir pour les prochaines versions d'Hugo.</li></ul>
+
+
+
+  - kind: block
+    template: title
+    title: >-
+      Release Back
+    slug: >-
+      release-back
+    ranks:
+      base: 2
+      self: 2
+    top:
+      active: true
+      title: 
+        value: >-
+          Release Back
+        heading: 2
+
+    data:
+      layout: classic
+
+
+  - kind: block
+    template: chapter
+
+
+    ranks:
+      base: 3
+    top:
+      active: false
+
+    data:
+      layout: no_background
+      text: >-
+        <ul><li>Correction d'une mauvaise présentation des contextes d'utilisation des images</li></ul><ul><li>Sur le bloc timeline, le showcase montre maintenant le nombre de sites en production avec osuny : <a href="https://showcase.osuny.org/timeline">https://showcase.osuny.org/timeline</a> </li></ul><ul><li>Ajout d'accès aux settings pour les website managers</li></ul><ul><li>Le ratio des images était mal calculé et est désormais réparé</li></ul><ul><li>Les événements très longs qui échouaient sont réparés</li></ul><ul><li>Ajout d'une sécurité pour les admins : les délais d'accord de droits sont réduits</li></ul><ul><li>Corrections diverses et mises à jour de versions des langages de programmation (point sur les langages de programmation : avec le développement de l'IA, ces mises à jour ont lieu de plus en plus fréquemment)  </li></ul><ul><li>Détection des blocs HTML qui sont vides pour éviter de bloquer la compilation du site</li></ul><ul><li>Suppression des liens de projet dans la prévisualisation en admin, sauf que dans la preview des blocs projets qui sont spécifiques au site, on mettait des liens mais ça ne servait à rien</li></ul><ul><li>Possibilité de filtrer les utilisateurs par rôle sur la partie de serveur</li></ul><ul><li>Affichage de la date de mise à jour des fichiers et des photos</li></ul><ul><li>Suppression de l'html dans les fichiers.ics (événements téléchargés)</li></ul><ul><li>Amélioration du lien entre personne et utilisateurices</li></ul><ul><li>Déploiement en back d'un type de mise en avant (donc 3 possibilités : faible, llégère, forte)</li></ul><ul><li>Possibilité de gérer le bloc de footer pour les gestionnaires de sites web</li></ul><ul><li>Maintenant, l'administration peut voir et filtrer l'état d'optin des gens, mais elle ne peut pas forcer l'optin d'un usager</li></ul><ul><li>Intégration de NoDC (no Data center = Pas de datacenter) : une personne de Deuxfleurs qui souhaite s'orienter sur la prestation d'un service d'hébergement, la suite de l'espace de prototypage de Deuxfleurs. Ambition de devenir le Netlify de la postcroissance (européen, sans datacenter, avec une indépendance en énergie également). Actuellement, un point est à la maison noesya, on fait des tests sur osuny, et ensuite on verra pour un transfert des sites qui souhaitent être transférés. Maintenant, systématiquement, les sites seront hébergés par NoDC. Cela rejoint la campagne de souveraineté sur laquelle on travaille avec Louis Derrac, qu'on prépare au premier trimestre 2027, pour financer les coûts ponctuels et récurrents et l'implémentation de fournisseurs européens (sortie de github par exemple).</li></ul>
+
+
+
+  - kind: block
+    template: title
+    title: >-
+      Nouveautés sites
+    slug: >-
+      nouveautes-sites
+    ranks:
+      base: 2
+      self: 2
+    top:
+      active: true
+      title: 
+        value: >-
+          Nouveautés sites
+        heading: 2
+
+    data:
+      layout: classic
+
+
+  - kind: block
+    template: chapter
+
+
+    ranks:
+      base: 3
+    top:
+      active: false
+
+    data:
+      layout: no_background
+      text: >-
+        <ul><li>ctrl académie par Ecedi : <a href="https://www.ctrl-academie.fr/">https://www.ctrl-academie.fr/</a> </li></ul><ul><li><a href="https://dokidocs.com/">https://dokidocs.com/</a></li></ul><ul><li><a href="https://gccd.iut.u-bordeaux.fr/">https://gccd.iut.u-bordeaux.fr/</a></li></ul><ul><li><a href="https://manufacture.institut.design/">https://manufacture.institut.design/</a></li></ul><ul><li><a href="https://rdv.code-filao.fr/">https://rdv.code-filao.fr/</a></li></ul><ul><li><a href="https://www.thecuriousbards.com/">https://www.thecuriousbards.com/</a></li></ul><ul><li>Nicolas Paries présente le site de Matt Tutt en cours de réalisation, no to big tech</li></ul>
+
+
+
+  - kind: block
+    template: title
+    title: >-
+      Discussions
+    slug: >-
+      discussions
+    ranks:
+      base: 2
+      self: 2
+    top:
+      active: true
+      title: 
+        value: >-
+          Discussions
+        heading: 2
+
+    data:
+      layout: classic
+
+
+  - kind: block
+    template: chapter
+
+
+    ranks:
+      base: 3
+    top:
+      active: false
+
+    data:
+      layout: no_background
+      text: >-
+        <p><b>CGU</b></p><p><i>Sandra : </i>Présentation d'un cas de ce qui s'est passé avec Kirby. Récemment, une personne de l'équipe Kirby a choisi de refuser la création d'un site pour l'afd en Allemagne. Qu'en pensez-vous côté osuny ?<br>Voir ici : <a href="https://getkirby.com/license/2026-09-08#restrictions__disallowed-uses">https://getkirby.com/license/2026-09-08#restrictions__disallowed-uses</a></p><p><i>Arnaud :</i> Effectivement, ça pose la question de la responsabilité de chacun : hébergeur, fournisseur de service osuny ; acutellement tout tient dans les CGV de noesya. Il faudrait faire des CGU osuny.  </p><p><i>Seb :</i> Oui, il faudrait.</p><p>Choix : création de CGU, et partage de ces CGU (slack, mail...) ; Ensuite, créditer Sandra et Kirby (valider avant d'envoyer le texte)</p><p><b>Communs et genre</b></p><p><i>Olivia :</i> Prenons un temps pour présenter Justine, MCF a l'université de Montpellier, groupe de travail sur les communs et le genre.</p><p><i>Justine :</i> Je suis enseignante chercheuse et aussi à la coop des communs, je suis dans le GDT genre et commun avec Vera Vidal et Croline de Meyer. Il y a des choses qui ont été observées, et on travaille dessus. Je suis ici pour observer ce qui s'est passé.</p><p><i>Arnaud :</i> Olivia tu peux nous donner du contexte ?</p><p><i>Olivia :</i> L'an dernier, on s'est rendu compte que la part de développeuses qui s'emparent d'osuny est importante. On s'est donc dit qu'un sujet était à creuser, on a fait une première réunion en non-mixité qui s'est bien passée. On pense mener un événement à la maison noesya en janvier qui explore cette thématique. On attend de s'accorder en janvier.</p><p><b>Financier</b></p><p><i>Sandra :</i> on a des personnes qui ont de l'intérêt pour ce genre de site, mais si les personnes ne peuvent pas payer, ne correspondent pas à la cible, comment on fait ? Je pense proposer à des personnes à l'étranger. J'ai peut-être pas assez présenté que derrière l'outil, il y a l'équipe, et qu'il faut faire fonctionner Deuxfleurs, la maintenance et l'accessibilité.</p><p><i>Arnaud :</i> Explication des coûts : quand on parle du cout d'osuny, il y a plusieurs logiques qui se superposent : travail de code du site, TMA, contribution libre à osuny (ajd portée par noesya). Ce n'est pas bien clair à ce sujet. Il y a encore du boulot d'explication et de simplification. On avait eu une discussion sur les sites des artisan·es d'art (il y a quelques mois). On pensait faire une sorte de système de template combinable. typo, couleurs, header et footer. Au final, on a pas fait ça. Sandra, est-ce que ce serait pas un bon moment pour fabriquer un système de template.</p><p><i>Sandra :</i> Super idée ! Il faut aussi regarder les artisan·es qui n'ont pas forcément de site, qui vont pouvoir promouvoir leur activité en dehors de FB, instagram, etc.  </p><p><i>Arnaud :</i> Une solution pour des gens qui veulent juste des choses simples et bien, on part sur ça de notre côté. Il ne faut pas négliger le côté accompagnement humain pour des personnes pour qui le numérique est pénible. </p><p><i>Sandra :</i> Je voulais rajouter quelque chose, il y a d'un côté des gens qui sont pas à l'aise, et d'autre plus à l'aise qui veulent utiliser l'IA, et passer par des agents IA. Ca ne devrait pas avoir lieu, mais ça arrive. La question des agents IA avec nos outils, elle se pose aussi. </p><p><i>Arnaud : </i>Nous au niveau de noesya, on a pas encore de doctrine sur l'IA, on a besoin encore besoin de temps. Sur osuny, quelqu'un a essayé, mais jusqu'à maintenant ce sont des échecs. N'est ce pas une bonne piste ? Je ne sais pas. D'un autre côté, on lance avec Etienne Mineur une expérimentation de modèle d'IA libre, dans les ruines, sur des machines reconditionnées sur lesquelles on peut faire tourner des petits modèles préconfigurés par rapport à des pratiques métiers et qui sont de l'assemblage de ruines. Est-ce qu'on ne mettrait pas dans les règles de fonctionnement d'une de ces machines toute la doc osuny etc, pour proposer une machine qui sait faire de la config et du Saas osuny.</p><p><i>Sandra :</i> Je pense qu'il y a toujours ce côté humain. <br><i>Arnaud :</i> La question que posait Sandra, c'est qu'est-ce qu'on fait des personnes qui veulent tout faire avec Claude. Actuellement il y a un mouvement de retrait de sites wordpress. Leur proportion baisse et assez massivement, au profit de sites qui n'ont pas de CMS.</p><p><i>PAB+Alexis :</i> Effectivement, les statistiques le confirment</p><p><i>Sandra : </i>confirme</p><p><i>Arnaud : </i>Je propose qu'on maintienne le caractère humain pour osuny, mais ça ouvre la question de comment on affirme </p><p><i>Sandra : </i>insister sur le fait qu'il ya des humains derrière le site, et il faudrait insister sur la qualité et les gens devraient pouvoir comprendre ce que c'est de faire un site avec osuny. Pas faire un site pour faire un site.</p><p><i>Arnaud : </i>Donc pas d'IA.</p><p><i>Sandra :</i> tout à fait, d'autant que ça crée une dépendance.</p><p><b>Images et photos</b></p><p><i>Justin :</i> peut être remplacer le terme photo par images dans la photothèque</p><p>Accord général, le terme sera modifié.</p><p><b>MISC</b></p><ul> <li>Pour les pages natives, financer la possibilité d'ajouter des blocs en dessous du bloc liste obligatoire. Ce bloc obligatoire pourra alors être dépublié mais jamais supprimé.</li> <li>Quelles pages natives garder : personnes, politique de confidentialité, équipe éditoriale. Ces pages ont été créées au début d'osuny mais leur contenu est douteux, et on se demande si on doit continuer à les garder.</li> <li>La présentation des blocs, aujourd'hui en code, pourra être intégré du côté éditorial, cela avait déjà été validé dans une précédente assemblée. Il faut le budget et prendre le temps de l'intégrer.<br> </li> <li>Gestion de la pérennité dans l'espace de gestion des images (photothèque).</li> <li>Développement d'une fonction de redirection améliorée des contenus lors de la curation en front.</li> </ul>
 
 
 
